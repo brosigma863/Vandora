@@ -704,23 +704,12 @@
 
     <!-- Section 1: Hero Section -->
     <!-- Section 1: Hero Section with Local Video -->
+<<!-- Section 1: Hero Section with Background Video -->
 <section class="hero">
-    <!-- Local Video File -->
     <video class="hero-video-bg" autoplay loop muted playsinline poster="logo.jpg">
         <source src="hero-video.mp4" type="video/mp4">
-        <!-- Optional fallback for older browsers -->
-        Your browser does not support the video tag.
     </video>
-<script>
-    // Force play and mute programmatically for strict browsers
-    const video = document.getElementById('heroVideo');
-    if (video) {
-        video.muted = true;
-        video.play().catch(error => {
-            console.log("Autoplay was prevented:", error);
-        });
-    }
-</script>
+
     <div class="hero-overlay"></div>
 
     <div class="container hero-content">
